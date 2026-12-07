@@ -23,7 +23,7 @@
  */
 // Все пути считаются от области service worker: сайт может жить и в корне домена, и в подпапке.
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, "");
-const VERSION = "barracuda-v2";
+const VERSION = "barracuda-v3";
 const STATIC = `md-static-${VERSION}`;
 const PAGES = `md-pages-${VERSION}`;
 const OFFLINE_URL = `${BASE}/offline.html`;
