@@ -1,0 +1,57 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1ua2kfq9s-me6.js"
+3:"/_next/static/chunks/2iciavuckwqv2.js"
+4:"/_next/static/chunks/0kyhjbav8dl05.js"
+5:"/_next/static/chunks/1e702i_9vq39q.js"
+6:I[45745,["$2","$3","$4","$5"],"Header"]
+7:I[39756,["$2","$3","$4","$5"],"default"]
+8:"/_next/static/chunks/2_uf-1njtqfbb.js"
+9:I[58298,["$2","$3","$4","$5","$8"],"default"]
+a:I[37457,["$2","$3","$4","$5"],"default"]
+b:I[50417,["$2","$3","$4","$5"],"BottomNav"]
+c:I[85807,["$2","$3","$4","$5"],"SoonToast"]
+d:I[30869,["$2","$3","$4","$5"],"ThemeSync"]
+e:I[92766,["$2","$3","$4","$5"],"PwaRegister"]
+f:I[53985,["$2","$3","$4","$5"],"AppStatus"]
+16:"$Sreact.suspense"
+17:"/_next/static/chunks/355zhmk-m4flr.js"
+18:I[28206,["$2","$3","$4","$5","$17"],"BookingSkeleton"]
+19:"BookingWithProfile"
+1a:I[63257,["$2","$3","$4","$5","$17"],"$19"]
+1b:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"ViewportBoundary"
+1f:I[97367,["$2","$3","$4","$5"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$2","$3","$4","$5"],"$20"]
+:HL["/_next/static/chunks/1pupqw5-_53pq.css","style"]
+11:X
+14:X
+14:C
+15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page-enter mx-auto min-h-svh px-5 pb-[calc(env(safe-area-inset-bottom)+128px)] pt-[calc(env(safe-area-inset-top)+92px)] lg:px-16 lg:pb-28 lg:pt-40 max-w-[760px]","children":["$","$16",null,{"fallback":["$","$L18",null,{}],"children":["$","$L1a",null,{}]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/355zhmk-m4flr.js","async":true}]],["$","$L1b",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":null,"s":"$11"}}]]
+12:[["children",{"s":"booking","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@13","v":"$14","s":"$11"},"c":"$Q15"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1pupqw5-_53pq.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2iciavuckwqv2.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0kyhjbav8dl05.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1e702i_9vq39q.js","async":true}]],["$","html",null,{"lang":"ru","className":"_8KDLtW_variable GpgOZW_variable nRonSa_variable antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var p=null;try{p=localStorage.getItem(\"bd-theme\")}catch(e){}if(p!==\"light\"&&p!==\"dark\"&&p!==\"system\")p=\"dark\";var d=p===\"dark\"||(p===\"system\"&&matchMedia(\"(prefers-color-scheme: dark)\").matches);var t=d?\"dark\":\"light\";document.documentElement.dataset.theme=t;var m=document.createElement(\"meta\");m.name=\"theme-color\";m.id=\"md-theme-color\";m.content={\"light\":\"#f5f5f5\",\"dark\":\"#0a0a0a\"}[t];document.head.prepend(m)}catch(e){}})()"}}],["$","meta",null,{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#f5f5f5"}],["$","meta",null,{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0a0a0a"}]]}],["$","body",null,{"className":"min-h-svh bg-mist text-graphite","children":[["$","$L6",null,{}],["$","$L7",null,{"parallelRouterKey":"children","error":"$9","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/2_uf-1njtqfbb.js","async":true}]],"template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Запись · Barracuda"}],["$","meta","1",{"name":"description","content":"Запись на детейлинг за три шага: услуга, дата и время, телефон."}],["$","meta","2",{"name":"application-name","content":"Barracuda"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"Barracuda"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","8",{"property":"og:title","content":"Barracuda: студия детейлинга в Якутске"}],["$","meta","9",{"property":"og:description","content":"Студия детейлинга в Якутске: полировка, керамика, защитная плёнка, шумоизоляция, удаление вмятин без покраски, химчистка, тонировка. Запись онлайн за три шага."}],["$","meta","10",{"property":"og:site_name","content":"Barracuda Detailing"}],["$","meta","11",{"property":"og:locale","content":"ru_RU"}],["$","meta","12",{"property":"og:image","content":"https://barracuda-detailing.github.io/icons/og.png"}],"$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],"$L30"]}],"p":"$@31","v":null,"s":"$11"}},"a":"$@32","u":"$@33","b":"XpCgOCfVdidh2g6w5PaF-"}
+34:I[27201,["$2","$3","$4","$5"],"IconMark"]
+1c:null
+22:["$","meta","13",{"property":"og:image:width","content":"1200"}]
+23:["$","meta","14",{"property":"og:image:height","content":"630"}]
+24:["$","meta","15",{"property":"og:image:alt","content":"Barracuda Detailing, Якутск"}]
+25:["$","meta","16",{"property":"og:type","content":"website"}]
+26:["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}]
+27:["$","meta","18",{"name":"twitter:title","content":"Barracuda: студия детейлинга в Якутске"}]
+28:["$","meta","19",{"name":"twitter:description","content":"Студия детейлинга в Якутске: полировка, керамика, защитная плёнка, шумоизоляция, удаление вмятин без покраски, химчистка, тонировка. Запись онлайн за три шага."}]
+29:["$","meta","20",{"name":"twitter:image","content":"https://barracuda-detailing.github.io/icons/og.png"}]
+2a:["$","meta","21",{"name":"twitter:image:alt","content":"Barracuda Detailing, Якутск"}]
+2b:["$","meta","22",{"name":"twitter:image:width","content":"1200"}]
+2c:["$","meta","23",{"name":"twitter:image:height","content":"630"}]
+2d:["$","link","24",{"rel":"icon","href":"/icon.png?icon.2yzle3flft5_j.png","sizes":"64x64","type":"image/png"}]
+2e:["$","link","25",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0cmmtuoj42qc-.png","sizes":"180x180","type":"image/png"}]
+2f:["$","$L34","26",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+11:300
+33:true
+11:C
+32:0
+13:"$undefined"
+10:"$undefined"
+31:"$undefined"
+1d:"$undefined"

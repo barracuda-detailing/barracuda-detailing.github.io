@@ -1,0 +1,56 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/1ua2kfq9s-me6.js"
+3:"/_next/static/chunks/2iciavuckwqv2.js"
+4:"/_next/static/chunks/0kyhjbav8dl05.js"
+5:"/_next/static/chunks/1e702i_9vq39q.js"
+6:I[45745,["$2","$3","$4","$5"],"Header"]
+7:I[39756,["$2","$3","$4","$5"],"default"]
+8:"/_next/static/chunks/2_uf-1njtqfbb.js"
+9:I[58298,["$2","$3","$4","$5","$8"],"default"]
+a:I[37457,["$2","$3","$4","$5"],"default"]
+b:I[50417,["$2","$3","$4","$5"],"BottomNav"]
+c:I[85807,["$2","$3","$4","$5"],"SoonToast"]
+d:I[30869,["$2","$3","$4","$5"],"ThemeSync"]
+e:I[92766,["$2","$3","$4","$5"],"PwaRegister"]
+f:I[53985,["$2","$3","$4","$5"],"AppStatus"]
+16:"/_next/static/chunks/1mosg4pclouuk.js"
+17:"/_next/static/chunks/3j0mubdgmvoy6.js"
+18:I[3412,["$2","$3","$4","$5","$16","$17"],"GarageContent"]
+19:I[97367,["$2","$3","$4","$5"],"OutletBoundary"]
+1a:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[97367,["$2","$3","$4","$5"],"$1d"]
+1f:"MetadataBoundary"
+20:I[97367,["$2","$3","$4","$5"],"$1f"]
+:HL["/_next/static/chunks/1pupqw5-_53pq.css","style"]
+11:X
+14:X
+14:C
+15:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page-enter mx-auto min-h-svh px-5 pb-[calc(env(safe-area-inset-bottom)+128px)] pt-[calc(env(safe-area-inset-top)+92px)] lg:px-16 lg:pb-28 lg:pt-40 max-w-[760px]","children":[["$","header",null,{"className":"mb-8 lg:mb-12","children":[["$","h1",null,{"className":"text-[clamp(28px,8.2vw,36px)] font-semibold leading-[1.04] tracking-[-0.04em] text-ink [overflow-wrap:anywhere] lg:text-[56px]","children":"Мой гараж"}],["$","p",null,{"className":"mt-3 max-w-[52ch] text-[15.5px] leading-[1.5] text-muted lg:text-[17px]","children":"Ваши автомобили и история заявок."}]]}],["$","p",null,{"className":"mb-10 rounded-2xl bg-white px-4 py-3 text-[14px] leading-[1.45] text-graphite ring-1 ring-inset ring-line lg:mb-12","children":"Автомобили, история заявок и профиль хранятся только на этом устройстве."}],["$","$L18",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/1mosg4pclouuk.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3j0mubdgmvoy6.js","async":true}]],["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}],"p":"$@1c","v":null,"s":"$11"}}]]
+12:[["children",{"s":"garage","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@13","v":"$14","s":"$11"},"c":"$Q15"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1pupqw5-_53pq.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1ua2kfq9s-me6.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2iciavuckwqv2.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0kyhjbav8dl05.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1e702i_9vq39q.js","async":true}]],["$","html",null,{"lang":"ru","className":"_8KDLtW_variable GpgOZW_variable nRonSa_variable antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var p=null;try{p=localStorage.getItem(\"bd-theme\")}catch(e){}if(p!==\"light\"&&p!==\"dark\"&&p!==\"system\")p=\"dark\";var d=p===\"dark\"||(p===\"system\"&&matchMedia(\"(prefers-color-scheme: dark)\").matches);var t=d?\"dark\":\"light\";document.documentElement.dataset.theme=t;var m=document.createElement(\"meta\");m.name=\"theme-color\";m.id=\"md-theme-color\";m.content={\"light\":\"#f5f5f5\",\"dark\":\"#0a0a0a\"}[t];document.head.prepend(m)}catch(e){}})()"}}],["$","meta",null,{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#f5f5f5"}],["$","meta",null,{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0a0a0a"}]]}],["$","body",null,{"className":"min-h-svh bg-mist text-graphite","children":[["$","$L6",null,{}],["$","$L7",null,{"parallelRouterKey":"children","error":"$9","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/2_uf-1njtqfbb.js","async":true}]],"template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]]}]]}],"p":"$@10","v":null,"s":"$11"},"c":"$Q12"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Мой гараж · Barracuda"}],["$","meta","1",{"name":"description","content":"Ваши автомобили и история заявок."}],["$","meta","2",{"name":"application-name","content":"Barracuda"}],["$","link","3",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","6",{"name":"apple-mobile-web-app-title","content":"Barracuda"}],["$","meta","7",{"name":"apple-mobile-web-app-status-bar-style","content":"black-translucent"}],["$","meta","8",{"property":"og:title","content":"Barracuda: студия детейлинга в Якутске"}],["$","meta","9",{"property":"og:description","content":"Студия детейлинга в Якутске: полировка, керамика, защитная плёнка, шумоизоляция, удаление вмятин без покраски, химчистка, тонировка. Запись онлайн за три шага."}],["$","meta","10",{"property":"og:site_name","content":"Barracuda Detailing"}],["$","meta","11",{"property":"og:locale","content":"ru_RU"}],["$","meta","12",{"property":"og:image","content":"https://barracuda-detailing.github.io/icons/og.png"}],"$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],"$L2f"]}],"p":"$@30","v":null,"s":"$11"}},"a":"$@31","u":"$@32","b":"XpCgOCfVdidh2g6w5PaF-"}
+33:I[27201,["$2","$3","$4","$5"],"IconMark"]
+1b:null
+21:["$","meta","13",{"property":"og:image:width","content":"1200"}]
+22:["$","meta","14",{"property":"og:image:height","content":"630"}]
+23:["$","meta","15",{"property":"og:image:alt","content":"Barracuda Detailing, Якутск"}]
+24:["$","meta","16",{"property":"og:type","content":"website"}]
+25:["$","meta","17",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","18",{"name":"twitter:title","content":"Barracuda: студия детейлинга в Якутске"}]
+27:["$","meta","19",{"name":"twitter:description","content":"Студия детейлинга в Якутске: полировка, керамика, защитная плёнка, шумоизоляция, удаление вмятин без покраски, химчистка, тонировка. Запись онлайн за три шага."}]
+28:["$","meta","20",{"name":"twitter:image","content":"https://barracuda-detailing.github.io/icons/og.png"}]
+29:["$","meta","21",{"name":"twitter:image:alt","content":"Barracuda Detailing, Якутск"}]
+2a:["$","meta","22",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","23",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","24",{"rel":"icon","href":"/icon.png?icon.2yzle3flft5_j.png","sizes":"64x64","type":"image/png"}]
+2d:["$","link","25",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0cmmtuoj42qc-.png","sizes":"180x180","type":"image/png"}]
+2e:["$","$L33","26",{}]
+2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+11:300
+32:true
+11:C
+31:0
+13:"$undefined"
+10:"$undefined"
+30:"$undefined"
+1c:"$undefined"
